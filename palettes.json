@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "name": "Botanical Burgundy & Olive",
+    "description": "Earthy, vintage, and organic tones inspired by botanical illustrations.",
+    "colors": [
+      { "name": "Warm Cream", "hex": "#E6D2AD" },
+      { "name": "Dried Moss", "hex": "#D5D075" },
+      { "name": "Deep Burgundy", "hex": "#601529" },
+      { "name": "Olive Bark", "hex": "#646033" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Neon Abyss (Elegant Harmony)",
+    "description": "Deep oceanic purples contrasted with glowing bioluminescent pinks and blues.",
+    "colors": [
+      { "name": "Space Grey", "hex": "#13002A" },
+      { "name": "Your Darkness", "hex": "#2A0245" },
+      { "name": "Christalle", "hex": "#3A1E67" },
+      { "name": "Chinese Blue", "hex": "#38518E" },
+      { "name": "Tutuji Pink", "hex": "#E65A98" },
+      { "name": "Vanity", "hex": "#5491B3" },
+      { "name": "Vivid Cerise", "hex": "#D3197E" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cyberpunk Night (Color Palette 113)",
+    "description": "Electric neon greens and yellows against dark rainy street shadows.",
+    "colors": [
+      { "name": "Ripe Plum", "hex": "#5C1966" },
+      { "name": "Sambucus", "hex": "#021826" },
+      { "name": "Fanfare", "hex": "#01595A" },
+      { "name": "Spearmint", "hex": "#06F284" },
+      { "name": "Lima", "hex": "#9BFF6C" },
+      { "name": "Hexos Palesun", "hex": "#EAF405" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Emerald & Gold Luxury",
+    "description": "A rich, sophisticated spectrum of emerald greens paired with metallic golds.",
+    "colors": [
+      { "name": "Emerald 1", "hex": "#026A4E" },
+      { "name": "Emerald 2", "hex": "#047857" },
+      { "name": "Emerald 3", "hex": "#059669" },
+      { "name": "Emerald 4", "hex": "#10B981" },
+      { "name": "Emerald 5", "hex": "#34D399" },
+      { "name": "Deep Emerald", "hex": "#014D3A" },
+      { "name": "Gold 1", "hex": "#D4AF37" },
+      { "name": "Gold 2", "hex": "#C9A227" },
+      { "name": "Gold 3", "hex": "#E1B12C" },
+      { "name": "Gold 4", "hex": "#F0C75E" },
+      { "name": "Gold 5", "hex": "#F7D77A" },
+      { "name": "Dark Goldenrod", "hex": "#B8860B" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Monochromatic Forest Greens",
+    "description": "A smooth, natural gradient from sunlit moss to deep pine shadows.",
+    "colors": [
+      { "name": "Sunlit Moss", "hex": "#D5D170" },
+      { "name": "Olive Meadow", "hex": "#AAB952" },
+      { "name": "Fern Leaf", "hex": "#7C9D39" },
+      { "name": "Forest Green", "hex": "#528124" },
+      { "name": "Deep Canopy", "hex": "#2D6514" },
+      { "name": "Pine Shadow", "hex": "#104908" },
+      { "name": "Midnight Forest", "hex": "#012D04" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Pastel Aura",
+    "description": "Dreamy, vibrant, and energetic gradient-inspired hues.",
+    "colors": [
+      { "name": "Lavender Veil", "hex": "#FFEAFC" },
+      { "name": "Soft Periwinkle", "hex": "#9D96FF" },
+      { "name": "Tuscan Sun", "hex": "#FAC75A" },
+      { "name": "Vivid Orchid", "hex": "#C936AE" },
+      { "name": "Yellow Green", "hex": "#BEDA62" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Amethyst & Vanilla",
+    "description": "Soft creamy lights balanced by regal purples and deep ultramarine.",
+    "colors": [
+      { "name": "Honeydew", "hex": "#F6FFE9" },
+      { "name": "Vanilla Custard", "hex": "#F2E0A4" },
+      { "name": "Periwinkle", "hex": "#CAC5E5" },
+      { "name": "Amethyst", "hex": "#A230A4" },
+      { "name": "Dark Ultramarine", "hex": "#290087" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Urban Sunset (Color Palette 004)",
+    "description": "High-contrast cool dusk blues meeting fiery sunset oranges and reds.",
+    "colors": [
+      { "name": "Stone Blue", "hex": "#3D4D65" },
+      { "name": "Downriver", "hex": "#032451" },
+      { "name": "Poinciana", "hex": "#CE2F25" },
+      { "name": "Flame", "hex": "#F94C1F" },
+      { "name": "Tangerine", "hex": "#FE8005" },
+      { "name": "Tacao", "hex": "#FBBA76" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Twilight Rose & Ocean",
+    "description": "A balanced 10-color transition from muted plums through deep teals to warm coral pinks.",
+    "colors": [
+      { "name": "Dusty Lilac", "hex": "#A887A6" },
+      { "name": "Muted Plum", "hex": "#845080" },
+      { "name": "Deep Violet", "hex": "#583C68" },
+      { "name": "Ocean Abyss", "hex": "#053961" },
+      { "name": "Deep Teal", "hex": "#044E71" },
+      { "name": "Cerulean Teal", "hex": "#04819D" },
+      { "name": "Soft Blush", "hex": "#FEB0AE" },
+      { "name": "Coral Pink", "hex": "#FC93A1" },
+      { "name": "Rose Quartz", "hex": "#ED75A1" },
+      { "name": "Raspberry Rose", "hex": "#BC5274" }
+    ]
+  }
+]
